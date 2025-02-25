@@ -45,7 +45,7 @@ You can learn more about the T7 Patch [here](https://github.com/shiversoftdev/t7
 - Minimize in-game stuttering caused by real-time shader compilation  
 - Enhance performance and reduce latency, especially for stutter-prone games  
 
-Learn more about [DXVK](https://github.com/doitsujin/dxvk), [DXVK-GPLAsync](https://gitlab.com/Ph42oN/dxvk-gplasync), and [shader stutter](https://youtu.be/f7yml1y3fDE?si=NpwybZNqIRVhxmL7).  
+Learn more about [DXVK](https://www.pcgamingwiki.com/wiki/DXVK), [DXVK-GPLAsync](https://gitlab.com/Ph42oN/dxvk-gplasync), and [shader stutter](https://youtu.be/f7yml1y3fDE?si=NpwybZNqIRVhxmL7).  
 
 ---
 
